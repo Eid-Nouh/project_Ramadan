@@ -21,6 +21,16 @@ A sports tournament management platform built with Django REST Framework + React
 | Admin Panel | Django admin for full data management |
 | Arabic UI | Full Arabic interface with proper RTL support |
 
+
+<img width="1725" height="639" alt="image" src="https://github.com/user-attachments/assets/43cf0d0c-a6cc-41ae-a180-3aefc39f475b" />
+
+<img width="1712" height="845" alt="image" src="https://github.com/user-attachments/assets/9a9527bd-e0bc-4a27-9795-068b908eff1e" />
+<img width="1886" height="948" alt="image" src="https://github.com/user-attachments/assets/ac0241c4-6e40-48d7-bdcc-8a079b1a97dd" />
+
+<img width="1892" height="941" alt="image" src="https://github.com/user-attachments/assets/b3b97c98-0604-4842-932f-0fee136e5e1f" />
+
+
+
 ## Tech Stack
 
 ```
