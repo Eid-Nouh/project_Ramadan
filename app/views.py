@@ -1,7 +1,8 @@
-from rest_framework.views import APIView
 from rest_framework.response import Response
-from .models import *
-from .serializers import *
+from rest_framework.views import APIView
+
+from .models import Group, Match, News, Player
+from .serializers import GroupSerializer, MatchSerializer, NewsSerializer, PlayerSerializer
 
 
 class GroupsView(APIView):
@@ -20,7 +21,6 @@ class MatchesView(APIView):
             matches = Match.objects.all()
         serializer = MatchSerializer(matches, many=True)
         return Response(serializer.data)
-
 
 
 class TopPlayersView(APIView):

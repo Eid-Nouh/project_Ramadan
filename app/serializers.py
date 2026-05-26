@@ -1,5 +1,6 @@
 from rest_framework import serializers
-from .models import *
+
+from .models import Group, GroupStanding, Match, News, Player, Team
 
 
 class TeamSerializer(serializers.ModelSerializer):
