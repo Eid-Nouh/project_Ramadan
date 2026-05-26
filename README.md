@@ -1,4 +1,4 @@
-# AL_Saqia City - Tournament Management System
+#  Tournament Management System
 
 A sports tournament management platform built with Django REST Framework + React. Manage teams, groups, matches, standings, player stats, and news for Ramadan tournaments.
 
@@ -6,6 +6,7 @@ A sports tournament management platform built with Django REST Framework + React
 ![Django](https://img.shields.io/badge/Django-5.2-green?logo=django)
 ![DRF](https://img.shields.io/badge/DRF-3.16-red?logo=django)
 ![React](https://img.shields.io/badge/React-18-blue?logo=react)
+<img width="1776" height="902" alt="image" src="https://github.com/user-attachments/assets/5c0f0c8c-20aa-4509-b81a-24e612b9aa7d" />
 
 ---
 
